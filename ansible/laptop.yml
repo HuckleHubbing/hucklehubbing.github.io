@@ -1,6 +1,0 @@
----
-# Configure the laptop. Run: ansible-playbook laptop.yml
-- name: Configure laptop
-  ansible.builtin.import_playbook: common.yml
-  vars:
-    target: laptop
